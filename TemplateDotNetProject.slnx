@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TemplateDotNetProject/TemplateDotNetProject.csproj" />
+    <Project Path="src/TemplateDotNetProject.Migrator/TemplateDotNetProject.Migrator.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/TemplateDotNetProject.UnitTests/TemplateDotNetProject.UnitTests.csproj" />
+    <Project Path="tests/TemplateDotNetProject.IntegrationTests/TemplateDotNetProject.IntegrationTests.csproj" />
+  </Folder>
+  <Folder Name="/tools/" />
+</Solution>
